@@ -171,7 +171,7 @@
     "express": "^5.2.1",
     "fastify": "^5.12.3",
     "formidable": "^3.5.4",
-    "hono": "^4.13.5",
+    "hono": "^5.0.3",
     "minio": "^8.0.2",
     "multer": "^2.3.0",
     "oci-common": "^2.107.0",
